@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dinner Next Door • Speaky Swan</title>
+<link rel="stylesheet" href="style.css">
+<script src="game.js" defer></script>
+</head>
+<body>
+<header><button id="fullscreen" class="secondary" type="button" aria-pressed="false">Full screen</button><a href="https://vk.ru/speaky_swan" target="_blank" rel="noopener noreferrer">By Speaky Swan ↗</a></header>
+<main>
+<section id="home" class="home">
+<div class="intro">
+<p class="eyebrow">A New Year English game · A2–B1</p>
+<h1>Dinner<br>Next Door</h1>
+<p>Two doors. Two deliveries. One New Year’s dinner gone sideways.</p>
+<p>Watch the scenes, listen to the voice messages and help Mira get everyone to the table.</p>
+<button id="start" class="primary">Start the film <span aria-hidden="true">▶</span></button>
+</div>
+<img class="cover" src="assets/cover.jpg" alt="Two decorated apartment doors on New Year’s Eve">
+</section>
+<section id="play" hidden>
+<div class="scenehead"><p id="progress" class="eyebrow"></p><h2 id="title" tabindex="-1"></h2></div>
+<div class="layout">
+<div class="screen">
+<video id="film" controls muted playsinline preload="metadata" aria-label="Scene video"></video>
+<details id="visual"><summary>Scene description</summary><p id="description"></p></details>
+</div>
+<div class="panel">
+<p class="eyebrow" id="speaker"></p>
+<audio id="voice" controls preload="metadata" aria-label="Voice message"></audio>
+<details id="captions"><summary>Read the voice message</summary><p id="transcript"></p></details>
+<h3 id="question"></h3>
+<div id="choices" aria-labelledby="question"></div>
+<p id="feedback" aria-live="polite"></p>
+<button id="next" class="primary" hidden>Continue →</button>
+</div>
+</div>
+</section>
+<section id="end" class="ending" hidden>
+<div class="ending-film">
+<video id="celebration" src="assets/midnight.mp4" poster="assets/scene-5.jpg" controls muted playsinline preload="none" aria-label="New Year midnight celebration"></video>
+<span id="midnight-clock" class="clock" aria-hidden="true">23:59</span>
+<span id="new-year-greeting" class="new-year-greeting" hidden>Happy New Year!</span>
+</div>
+<div class="ending-copy">
+<p class="eyebrow">Midnight</p>
+<h2 id="endingTitle" tabindex="-1"></h2>
+<p id="endingText"></p>
+<p id="result"></p>
+<button id="restart" class="primary">Play again ↻</button>
+<p><a href="https://vk.ru/speaky_swan" target="_blank" rel="noopener noreferrer">By Speaky Swan ↗</a></p>
+</div>
+</section>
+</main>
+</body>
+</html>
